@@ -18,7 +18,7 @@ How reliably do hallucination detectors for LLM question answering hold up under
 
 | Project | What it does | Tech | Links |
 | :-- | :-- | :-- | :-- |
-| **AI-based Carbon Footprint Calculator** | Estimates a person's carbon emissions from daily activities and gives LLM-generated, personalised tips to reduce them. | FastAPI, Groq API (Llama 3.1 8B), LangChain, Docker | [Code](https://github.com/krunalss/carbonAI) · [Live demo](https://huggingface.co/spaces/krunalss/carbonAI) |
+| **AI-based Carbon Footprint Calculator** | Estimates a person's carbon emissions from daily activities and gives LLM-generated, personalised tips to reduce them. | FastAPI, Groq API (GPT-OSS 120B), LangChain, Docker | [Code](https://github.com/krunalss/carbonAI) · [Live demo](https://huggingface.co/spaces/krunalss/carbonAI) |
 | **AI for Public Policy** | LLM-powered FAQ generator that turns government policies into plain-language answers, plus bias and fairness analysis of policy documents. | Groq API, LangChain, Streamlit | Code coming soon |
 | **GeoAI Land Classifier** | Classifies and describes land use from satellite imagery. | Google Gemini Pro Vision, Bing Maps API, Streamlit | [Code](https://github.com/krunalss/GeoAI_LandClassifier) · [Live demo](https://geo-ai-land-classifier.streamlit.app/) |
 | **Medical RAG Chatbot** | Question answering over medical documents with retrieval-augmented generation. | OpenAI, LangChain, RAG | [Code](https://github.com/krunalss/rag_medical_bot) |
